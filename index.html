@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>べんぞー | フリーランスWebエンジニア ポートフォリオ</title>
+    <meta
+      name="description"
+      content="フリーランスWebエンジニア「べんぞー」のポートフォリオ。TypeScript / React / NestJS を主軸に、エネルギー・医療・官庁など責任の重い現場で10年以上の経験。地道に、でも着実に。"
+    />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OGP -->
+    <meta property="og:title" content="べんぞー | フリーランスWebエンジニア" />
+    <meta
+      property="og:description"
+      content="仕事も遊びも、コツコツ派のフリーランスWebエンジニア。エネルギー・医療・官庁など責任の重い現場で10年以上、Webシステムの設計から実装までを担当。"
+    />
+    <meta property="og:type" content="website" />
+    <!-- TODO(公開時): og:url を本番URLに差し替え -->
+    <!-- <meta property="og:url" content="https://{{USER}}.github.io/{{REPO}}/" /> -->
+    <meta property="og:image" content="images/ogp.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ============ ヘッダー ============ -->
+    <header>
+      <nav>
+        <a href="#hero" class="nav-logo">
+          <span>べんぞーのポートフォリオ</span>
+        </a>
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="メニューの開閉"
+        />
+        <label for="nav-toggle" class="nav-toggle-btn" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#works">Works</a></li>
+          <li><a href="#career">Career</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+    <!-- ============ ヒーロー ============ -->
+    <section id="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div>
+            <div class="hero-kicker">フリーランスWebエンジニア</div>
+            <h1 class="hero-title">
+              <span class="accent">地道</span>に、<br />
+              でも<span class="accent">着実</span>に。
+            </h1>
+            <p class="hero-sub">
+              仕事も遊びも、コツコツ派のフリーランスWebエンジニアです。<br />エネルギー・医療・官庁など、10年以上いろんな現場を経験してきました。
+            </p>
+            <div class="hero-cta">
+              <a href="#works" class="btn btn-primary">
+                仕事の実績を見る
+                <span class="btn-arrow">→</span>
+              </a>
+              <a href="#about" class="btn btn-outline">私のことを知る</a>
+            </div>
+          </div>
+
+          <!-- ヒーロービジュアル：山のそばに置かれたノートPC -->
+          <img
+            class="hero-visual"
+            src="images/hero-visual.svg"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ クイックサマリ帯 ============ -->
+    <div class="quick-strip">
+      <div class="quick-strip-inner">
+        <div class="quick-item">
+          <div class="quick-item-label">経歴</div>
+          <div class="quick-item-value small">2014年4月〜</div>
+        </div>
+        <div class="quick-item">
+          <div class="quick-item-label">メイン技術</div>
+          <div class="quick-item-value small">TypeScript / React / NestJS</div>
+        </div>
+        <div class="quick-item">
+          <div class="quick-item-label">稼働日数</div>
+          <div class="quick-item-value small">週3〜5日</div>
+        </div>
+        <div class="quick-item">
+          <div class="quick-item-label">稼働状況</div>
+          <div class="quick-item-value small">
+            <span class="quick-item-status-dot"></span>2027年1月〜 相談受付中
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ About ============ -->
+    <section id="about">
+      <div class="container">
+        <div class="section-label">About</div>
+        <h2 class="section-title">はじめまして</h2>
+        <p class="section-sub">
+          フリーランスWebエンジニアの「べんぞー」です。ここでは、私の仕事の向き合い方と、意外な一面を少しだけ紹介します。
+        </p>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-photo-frame">
+              <img src="images/avatar.png" alt="べんぞー" />
+            </div>
+            <div class="about-name">べんぞー</div>
+          </div>
+          <div class="about-body">
+            <p>
+              Webエンジニアとして2014年から働いています。最初の7年間はソフトウェア企業で、フロントエンドからバックエンドを中心に、幅広く経験しました。<br />現在はフリーランスとして、主に<em
+                >TypeScript / React / Next.js / NestJS</em
+              >を軸に中〜大規模なWebシステム開発に携わっています。
+            </p>
+            <p>
+              縁の下の力持ちタイプです。人前に立つのは苦手ですが、「またお願いしたい」と言ってもらえると嬉しいです。多くは語りませんが、仕事は丁寧にやります。
+            </p>
+            <p>
+              長期休暇を取得して、4,000km超の長距離トレイルを歩きました。途方もない長い距離を毎日歩き続けるには、体力だけでなく心の「セルフマネジメント」も大事です。焦らず、でも着実に。<em>長い道のりでも投げ出さない</em>のが、自分の強みだと思っています。
+            </p>
+          </div>
+        </div>
+
+        <div class="about-highlights">
+          <div class="about-hl">
+            <div class="about-hl-title">品質への意識</div>
+            <div class="about-hl-body">
+              医療・官庁・エネルギーなど、責任が重い現場が多かった分、自然と身につきました。
+            </div>
+          </div>
+          <div class="about-hl">
+            <div class="about-hl-title">根気強さ</div>
+            <div class="about-hl-body">
+              設計書のない既存コードの解析など、地道にコツコツ取り組むのが得意です。
+            </div>
+          </div>
+          <div class="about-hl">
+            <div class="about-hl-title">自走力</div>
+            <div class="about-hl-body">
+              フルリモートでも、遠隔のメンバーと情報共有しながら、成果を出してきました。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-label">Skills</div>
+        <h2 class="section-title">主な技術</h2>
+        <p class="section-sub">
+          TypeScript・JavaScriptを主軸に、フロントからバックエンドまで幅広く対応できます。
+        </p>
+
+        <div class="skill-cats">
+          <div class="cat-card">
+            <div class="cat-card-head">
+              <span class="cat-card-title">フロントエンド</span>
+            </div>
+            <div class="cat-tags">
+              <span class="cat-tag main">TypeScript / JavaScript</span>
+              <span class="cat-tag main">React</span>
+              <span class="cat-tag main">Next.js</span>
+              <span class="cat-tag">Vue.js</span>
+              <span class="cat-tag">Vuetify</span>
+              <span class="cat-tag">MUI</span>
+              <span class="cat-tag">HTML</span>
+              <span class="cat-tag">CSS</span>
+            </div>
+          </div>
+          <div class="cat-card">
+            <div class="cat-card-head">
+              <span class="cat-card-title">バックエンド</span>
+            </div>
+            <div class="cat-tags">
+              <span class="cat-tag main">Node.js</span>
+              <span class="cat-tag main">NestJS</span>
+              <span class="cat-tag">Express.js</span>
+              <span class="cat-tag">Python</span>
+              <span class="cat-tag">Java</span>
+              <span class="cat-tag">PHP</span>
+            </div>
+          </div>
+          <div class="cat-card">
+            <div class="cat-card-head">
+              <span class="cat-card-title">インフラ・データベース</span>
+            </div>
+            <div class="cat-tags">
+              <span class="cat-tag">AWS</span>
+              <span class="cat-tag">Docker</span>
+              <span class="cat-tag">PostgreSQL</span>
+              <span class="cat-tag">MySQL</span>
+              <span class="cat-tag">Redis</span>
+            </div>
+          </div>
+          <div class="cat-card">
+            <div class="cat-card-head">
+              <span class="cat-card-title">ツール・プロセス</span>
+            </div>
+            <div class="cat-tags">
+              <span class="cat-tag">Git</span>
+              <span class="cat-tag">REST API 設計</span>
+              <span class="cat-tag">アジャイル</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Works ============ -->
+    <section id="works">
+      <div class="container">
+        <div class="section-label">Works</div>
+        <h2 class="section-title">手がけた仕事</h2>
+        <p class="section-sub">
+          これまでさまざまな案件に携わってきました。ここではそのいくつかを紹介します。
+        </p>
+
+        <div class="works-list">
+          <div class="work-card">
+            <div class="work-top">
+              <div class="work-head">
+                <span class="work-cat">エネルギー / Webアプリ移行</span>
+                <span class="work-period">2023.07 — 2026.03</span>
+              </div>
+              <h3 class="work-title">エネルギー系業務システムのWebアプリ化</h3>
+              <p class="work-desc">
+                発電施設の燃料計画シミュレーションシステムを、既存のWindowsアプリからWebアプリへ移行。社会インフラに関わる、高い信頼性が求められる現場でした。
+              </p>
+            </div>
+            <div class="work-main">
+              <div class="work-thumb">
+                <img
+                  src="images/work-energy.png"
+                  alt="エネルギー系業務システムのWebアプリ化 概念図"
+                />
+              </div>
+              <div class="work-body">
+                <ul class="work-points">
+                  <li>
+                    旧システム（C/C#）のコア機能を対象に、コード解析・Webアプリへの移管・仕様書書き起こしを一貫して担当。
+                  </li>
+                  <li>
+                    新規機能について、業務ロジック・API設計から実装・保守まで一貫して担当。
+                  </li>
+                </ul>
+                <div class="work-tags">
+                  <span class="work-tag">TypeScript</span>
+                  <span class="work-tag">Next.js</span>
+                  <span class="work-tag">NestJS</span>
+                  <span class="work-tag">MySQL</span>
+                  <span class="work-tag">Redis</span>
+                  <span class="work-tag">Docker</span>
+                  <span class="work-tag">Keycloak</span>
+                  <span class="work-tag">Azure DevOps</span>
+                  <span class="work-tag">フルリモート</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="work-card">
+            <div class="work-top">
+              <div class="work-head">
+                <span class="work-cat">開発ツール / ダッシュボード</span>
+                <span class="work-period">2020.04 — 2020.12</span>
+              </div>
+              <h3 class="work-title">
+                開発プロジェクト可視化ダッシュボードの開発
+              </h3>
+              <p class="work-desc">
+                複数プロジェクトの進捗・コミット数・メンバー稼働状況を集約するダッシュボードの開発。アジャイル・フルリモート環境での開発を経験しました。
+              </p>
+            </div>
+            <div class="work-main">
+              <div class="work-thumb">
+                <img
+                  src="images/work-dashboard.png"
+                  alt="開発プロジェクト可視化ダッシュボードの概念図"
+                />
+              </div>
+              <div class="work-body">
+                <ul class="work-points">
+                  <li>
+                    チケットごとに目的とゴールを明確にし、作業方針を定めてから進めた。
+                  </li>
+                  <li>
+                    スプリント計画で見落としていた課題が発生した際、優先順位を整理し、対応／先送りの判断をチームに提案した。
+                  </li>
+                </ul>
+                <div class="work-tags">
+                  <span class="work-tag">JavaScript</span>
+                  <span class="work-tag">Vuetify</span>
+                  <span class="work-tag">Express.js</span>
+                  <span class="work-tag">PostgreSQL</span>
+                  <span class="work-tag">Docker</span>
+                  <span class="work-tag">Gitlab</span>
+                  <span class="work-tag">Jenkins</span>
+                  <span class="work-tag">アジャイル</span>
+                  <span class="work-tag">フルリモート</span>
+                  <span class="work-tag">Miro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Career ============ -->
+    <section id="career">
+      <div class="container">
+        <div class="section-label">Career</div>
+        <h2 class="section-title">これまでの歩み</h2>
+        <p class="section-sub">
+          エンジニアとして働き始めてから現在までの、主な出来事を時系列で紹介します。
+        </p>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-period">2014.04 — 2021.12 · 約7年</div>
+            <div class="tl-role">
+              ソフトウェア企業にてWebシステム開発（正社員）
+            </div>
+            <div class="tl-desc">
+              新入社員として、ソフトウェア企業に入社。医療・官庁・FinTech・社内ツールなど多業種の業務用Webシステムの設計・開発・保守に従事。フロントエンドからバックエンドまで幅広く担当しました。
+            </div>
+            <div class="tl-tags">
+              <span class="tl-tag">医療</span>
+              <span class="tl-tag">官庁 / 公共</span>
+              <span class="tl-tag">FinTech</span>
+              <span class="tl-tag">社内ツール</span>
+              <span class="tl-tag">フルリモート</span>
+              <span class="tl-tag">アジャイル</span>
+            </div>
+          </div>
+
+          <div class="tl-item is-hike">
+            <div class="tl-dot"></div>
+            <div class="tl-period">2022.01 — 2023.06 · 約1.5年</div>
+            <div class="tl-role">会社を退職して長期休暇を取得</div>
+            <div class="tl-desc">
+              退職後、独立に向けた準備と長距離ハイキングに集中した期間です。総延長4,000km超のPCT（パシフィック・クレスト・トレイル）を半年間かけて完歩しました。
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-period">2023.07 — 2026.03 · 約2.5年</div>
+            <div class="tl-role">フリーランスWebエンジニアとして案件参画</div>
+            <div class="tl-desc">
+              フリーランスとして、エネルギー系など責任の重いドメインで長期案件に参画しました。
+            </div>
+            <div class="tl-tags">
+              <span class="tl-tag">エネルギー</span>
+              <span class="tl-tag">フルリモート</span>
+            </div>
+          </div>
+
+          <div class="tl-item is-hike">
+            <div class="tl-dot"></div>
+            <div class="tl-period">2026.04 — 2026.12(予定)</div>
+            <div class="tl-role">計画的な長期休暇（長距離ハイキング）</div>
+            <div class="tl-desc">
+              次の長距離ハイキング（5,000km超）に向けた準備中です。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">お問い合わせ</h2>
+        <p class="section-sub">
+          お悩みのご相談から、長期案件のご依頼までお気軽にどうぞ。<br />
+          長期休暇の予定は事前にお伝えします。お引き受けしたお仕事は、責任を持って最後までやり切ります。
+        </p>
+
+        <table class="contact-info-table">
+          <tr>
+            <th>稼働開始</th>
+            <td>2027年1月〜 応相談</td>
+          </tr>
+          <tr>
+            <th>稼働日数</th>
+            <td>週3〜5日</td>
+          </tr>
+          <tr>
+            <th>契約形態</th>
+            <td>準委任・請負 可</td>
+          </tr>
+          <tr>
+            <th>勤務地</th>
+            <td>関東エリア / フルリモート可</td>
+          </tr>
+        </table>
+
+        <div class="contact-cta">
+          <a
+            href="https://forms.gle/uDCmXBXxg1F52L4t6"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            お問い合わせフォームへ
+            <span class="btn-arrow">→</span>
+          </a>
+          <a href="#works" class="btn btn-outline">実績をもう一度見る</a>
+        </div>
+      </div>
+    </section>
+    </main>
+
+    <!-- ============ フッター ============ -->
+    <footer>
+      <div>
+        <p>&copy; 2026 <strong>べんぞー</strong>. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 630"
+  width="1200"
+  height="630"
+  role="img"
+  aria-label="べんぞーのポートフォリオ - Freelance Web Engineer"
+>
+  <defs>
+    <style><![CDATA[
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&family=Zen+Kaku+Gothic+New:wght@900&display=swap');
+    ]]></style>
+    <clipPath id="avatarClip">
+      <rect x="820" y="155" width="320" height="320" rx="24" />
+    </clipPath>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="#fbf8f1" />
+
+  <!-- アバター枠背景 -->
+  <rect
+    x="820"
+    y="155"
+    width="320"
+    height="320"
+    rx="24"
+    fill="#f1ebdd"
+  />
+
+  <!-- アバター画像 -->
+  <image
+    href="avatar.png"
+    x="820"
+    y="155"
+    width="320"
+    height="320"
+    clip-path="url(#avatarClip)"
+    preserveAspectRatio="xMidYMid slice"
+  />
+
+  <!-- Pill（hero-kicker風） -->
+  <g transform="translate(80, 231)">
+    <rect width="336" height="50" rx="25" fill="#d8e8d9" />
+    <text
+      x="168"
+      y="32"
+      text-anchor="middle"
+      font-family="'JetBrains Mono', 'Menlo', 'Monaco', monospace"
+      font-weight="700"
+      font-size="18"
+      fill="#3a7a46"
+      letter-spacing="0.15em"
+    >FREELANCE WEB ENGINEER</text>
+  </g>
+
+  <!-- タイトル（サイトのhero-titleと同じフォント） -->
+  <text
+    x="80"
+    y="399"
+    font-family="'Zen Kaku Gothic New', 'Hiragino Sans', 'Yu Gothic', sans-serif"
+    font-weight="900"
+    font-size="68"
+    fill="#2a2621"
+    letter-spacing="-0.03em"
+  >べんぞーのポートフォリオ</text>
+</svg>

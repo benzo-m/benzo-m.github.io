@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="べんぞー">
+  <rect width="32" height="32" rx="6" fill="#d8e8d9"/>
+  <text
+    x="16"
+    y="24"
+    text-anchor="middle"
+    font-family="'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif"
+    font-weight="700"
+    font-size="20"
+    fill="#3a7a46"
+  >へ</text>
+  <circle cx="22" cy="12" r="2.3" fill="#3a7a46"/>
+  <circle cx="27" cy="10" r="2.3" fill="#3a7a46"/>
+</svg>

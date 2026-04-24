@@ -1,0 +1,94 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="山のそばに置かれたノートPC">
+  <defs>
+    <linearGradient id="hv-sky-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d9b3" />
+      <stop offset="55%" stop-color="#f4e8d0" />
+      <stop offset="100%" stop-color="#fdf4e4" />
+    </linearGradient>
+    <radialGradient id="hv-scene-inner" cx="50%" cy="110%" r="70%">
+      <stop offset="70%" stop-color="rgba(222,198,150,0)" />
+      <stop offset="100%" stop-color="rgba(222,198,150,0.45)" />
+    </radialGradient>
+    <clipPath id="hv-scene-clip">
+      <circle cx="200" cy="200" r="199" />
+    </clipPath>
+    <filter id="hv-laptop-shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" />
+      <feOffset dx="0" dy="14" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.2" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 円形シーン（枠線＋空グラデーション） -->
+  <g clip-path="url(#hv-scene-clip)">
+    <rect x="0" y="0" width="400" height="400" fill="url(#hv-sky-grad)" />
+
+    <!-- 太陽（2重グロー＋本体） -->
+    <circle cx="288" cy="98" r="54" fill="#e5b33f" fill-opacity="0.08" />
+    <circle cx="288" cy="98" r="42" fill="#e5b33f" fill-opacity="0.16" />
+    <circle cx="288" cy="98" r="30" fill="#e5b33f" />
+
+    <!-- 雲 -->
+    <rect x="48" y="112" width="60" height="15" rx="6" ry="6" fill="#ffffff" fill-opacity="0.65" />
+    <rect x="232" y="144" width="36" height="11" rx="4.5" ry="4.5" fill="#ffffff"
+      fill-opacity="0.65" />
+
+    <!-- 山（奥） -->
+    <polygon points="32,304 157,115 282,304" fill="#8fa88c" fill-opacity="0.85" />
+
+    <!-- 山（中・右、アクセント／雪冠付き） -->
+    <polygon points="180,304 290,164 400,304" fill="#3a7a46" />
+    <!-- 雪冠：clip-path polygon(50% 0, 78% 60%, 100% 100%, 0 100%, 22% 60%) を 幅56・高さ28 に適用、bottom=214 -->
+    <!-- <polygon points="290,214 311.68,230.8 318,242 262,242 268.32,230.8" fill="#fbf8f1" /> -->
+
+    <!-- 地面の境界ライン -->
+    <line x1="24" y1="304" x2="376" y2="304" stroke="rgba(100,80,50,0.2)" stroke-width="1.5"
+      stroke-linecap="round" />
+
+    <!-- 木（遠景） -->
+    <polygon points="30,304 37,270 44,304" fill="#2b5c35" />
+    <polygon points="335,304 344,276 353,304" fill="#2b5c35" />
+
+    <!-- 地面シェーディング -->
+    <rect x="0" y="305" width="400" height="200" fill="url(#hv-scene-inner)" />
+  </g>
+  <!-- 円の枠線 -->
+  <circle cx="200" cy="200" r="199" fill="none" stroke="#e3dccf" stroke-width="1.5" />
+
+  <!-- ノートPC -->
+  <g filter="url(#hv-laptop-shadow)">
+    <!-- 蓋本体（角丸矩形） -->
+    <rect x="68" y="199" width="264" height="165" rx="10" ry="10" fill="#ffffff" stroke="#2a2621"
+      stroke-width="2.5" />
+    <!-- 上部バー下罫線 -->
+    <line x1="70.25" y1="218.25" x2="329.75" y2="218.25" stroke="#2a2621" stroke-width="2" />
+    <!-- バー内の信号ドット -->
+    <circle cx="83" cy="209.25" r="3" fill="#FF5F57" />
+    <circle cx="93" cy="209.25" r="3" fill="#FEBC2E" />
+    <circle cx="103" cy="209.25" r="3" fill="#28C840" />
+
+    <!-- スクリーン内コードライン（5本、padding 12px、gap 7px） -->
+    <!-- スクリーン領域: x=82.25〜317.75 (幅235.5), y=231.25〜361.75 -->
+    <rect x="82.25" y="231.25" width="129.5" height="5" rx="2" ry="2" fill="#9b7dd4"
+      fill-opacity="0.7" />
+    <rect x="96.25" y="243.25" width="94.2" height="5" rx="2" ry="2" fill="#3a7a46"
+      fill-opacity="0.75" />
+    <rect x="96.25" y="255.25" width="160.14" height="5" rx="2" ry="2" fill="#c9764e"
+      fill-opacity="0.65" />
+    <rect x="82.25" y="267.25" width="70.65" height="5" rx="2" ry="2" fill="#2a2621"
+      fill-opacity="0.25" />
+    <rect x="96.25" y="279.25" width="113.04" height="5" rx="2" ry="2" fill="#3a7a46"
+      fill-opacity="0.75" />
+
+    <!-- ベース（本体下部） -->
+    <rect x="52" y="368" width="296" height="6" rx="3" ry="3" fill="#2a2621" />
+    <!-- ベースのハイライト -->
+    <rect x="170.4" y="370" width="59.2" height="2" rx="1" ry="1" fill="#ffffff" fill-opacity="0.2" />
+  </g>
+</svg>
