@@ -352,6 +352,10 @@ section {
   font-size: 14px;
   font-weight: 500;
 }
+/* 補足の括弧書きを途中で折り返さず、まとめて次の行へ送る */
+.quick-item-note {
+  white-space: nowrap;
+}
 .quick-item-status-dot {
   display: inline-block;
   width: 8px;
@@ -669,7 +673,7 @@ section {
   background: var(--paper);
   border: 2.5px solid var(--accent);
 }
-.tl-item.is-hike .tl-dot {
+.tl-item.is-break .tl-dot {
   border-color: var(--terra);
   background: var(--terra-pale);
 }
@@ -680,7 +684,7 @@ section {
   font-weight: 700;
   margin-bottom: 4px;
 }
-.tl-item.is-hike .tl-period {
+.tl-item.is-break .tl-period {
   color: #94522f;
 }
 .tl-role {
